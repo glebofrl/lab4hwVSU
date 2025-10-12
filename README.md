@@ -37,23 +37,22 @@ void main()
 	int firstA, firstB;
 	printf("===Жеребьевка команд===\n");
 	printf("Введите номера через пробел сначала команды А, потом команды В: ");
-	do {
 		scanf("%d %d", &a, &b);
 			firstA = a % 2 == 0;
 			firstB = b % 2 == 0;
-
 		printf("Право первого хода (1 - ходит, 0 - пропускает)\n");
 		printf("Команда А: %d\n", firstA);
 		printf("Команда B: %d\n", firstB);
-		printf("Если не выявлено ходящей команды - введите числа ещё раз. \n");
-	} while ((a % 2 == 0 & b % 2 == 0) | (a % 2 != 0 & b % 2 != 0));
+		printf("Если не выявлено ходящей команды, или право первенства неоднозначно - введите числа ещё раз. \n");
 
 	system("pause");
 }
 ```
 
 ## 3. Результаты работы программы
-<img width="837" height="211" alt="image" src="https://github.com/user-attachments/assets/61f2e05b-a0a2-4e2b-8c0d-67eef562088f" />
+<img width="859" height="217" alt="image" src="https://github.com/user-attachments/assets/9a00225d-e8f5-4e7b-9add-d610e1d604f4" />
+<img width="787" height="191" alt="image" src="https://github.com/user-attachments/assets/7e7ab74f-101d-4f5f-9837-db0f9274f2d0" />
+
 
 ## 4. Информация о разработчике
 
